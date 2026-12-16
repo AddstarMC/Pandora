@@ -203,10 +203,7 @@ public class MinigameLocks implements Module, Listener, CommandExecutor {
 
     public boolean CanLock(Minigame mg, Material mat) {
         HashMap<Material, Boolean> types = Lockables.get(mg);
-        if (types != null) {
-            return types.get(mat);
-        }
-        return false;
+        return types != null && Boolean.TRUE.equals(types.get(mat));
     }
 
     public String NiceItemName(Material mat) {
