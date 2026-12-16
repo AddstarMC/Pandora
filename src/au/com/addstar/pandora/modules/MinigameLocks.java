@@ -2,12 +2,12 @@ package au.com.addstar.pandora.modules;
 
 import au.com.addstar.pandora.MasterPlugin;
 import au.com.addstar.pandora.Module;
-import au.com.mineauz.minigames.MinigamePlayer;
 import au.com.mineauz.minigames.Minigames;
-import au.com.mineauz.minigames.events.EndMinigameEvent;
+import au.com.mineauz.minigames.events.EndedMinigameEvent;
 import au.com.mineauz.minigames.events.QuitMinigameEvent;
 import au.com.mineauz.minigames.events.StartMinigameEvent;
 import au.com.mineauz.minigames.minigame.Minigame;
+import au.com.mineauz.minigames.objects.MinigamePlayer;
 import net.md_5.bungee.api.ChatColor;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
@@ -256,7 +256,7 @@ public class MinigameLocks implements Module, Listener, CommandExecutor {
 
     // Clear locks when a game finishes
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
-    public void onMinigameEnd(EndMinigameEvent event) {
+    public void onMinigameEnd(EndedMinigameEvent event) {
         Minigame mg = event.getMinigame();
         ClearMinigameLocks(mg);
         EnableLocks(mg);

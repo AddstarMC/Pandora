@@ -488,7 +488,7 @@
         <dependency>
             <groupId>au.com.mineauz</groupId>
             <artifactId>Minigames</artifactId>
-            <version>1.13-ALPHA</version>
+            <version>1.21.4-SNAPSHOT</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.bukkit</groupId>
