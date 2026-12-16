@@ -98,7 +98,7 @@ public class MinigameLocks implements Module, Listener, CommandExecutor {
     }
 
     public void DebugMsg(int level, String msg) {
-        if (level >= Debug) {
+        if (Debug >= level) {
             System.out.println("[MinigameLocks] " + msg);
         }
     }
